@@ -13,7 +13,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 $cols = ($cols) ? $cols : 10;
 $rows = ($rows) ? $rows : 10;
-$color = ($color) ? $color : '#ffff00';
+$color = ($color) ? $color : '#cea0e4';
 ?>
 
 <form action="<?= htmlspecialchars($_SERVER['REQUEST_URI']) ?>" method="POST">
