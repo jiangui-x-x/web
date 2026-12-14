@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } else {
         $to = 'shokhina_ev@mail.ru';
 
-        $headers = "From: shokhina_ev@mail.ru\r\n";
+        $headers = "From: admin@center.ogu\r\n";
         $headers .= "MIME-Version: 1.0\r\n";
         $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 
