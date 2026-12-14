@@ -29,7 +29,7 @@ $color = ($color) ? $color : '#cc2f2f';
     <br>
     <input name="color" type="color" value="<?= htmlspecialchars($color) ?>" list="listColors">
     <datalist id="listColors">
-        <option>#ff0000</option>
+        <option>#cc2f2f</option>
         <option>#00ff00</option>
         <option>#0000ff</option>
     </datalist>
