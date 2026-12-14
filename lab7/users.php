@@ -24,14 +24,14 @@ spl_autoload_register(function (string $class): void {
     }
 });
 
-$user1 = new User('Иван', 'ivan', '12345');
-$user2 = new User('Пётр', 'petr', '67890');
-$user3 = new User('Анна', 'anna', 'qwerty');
+$user1 = new User('Кирилл', 'kirill', '12345');
+$user2 = new User('Амалия', 'alya', '67890');
+$user3 = new User('Егор', 'egor', 'qwerty');
 
 $user1->showInfo();
 $user2->showInfo();
 $user3->showInfo();
 
-$user = new SuperUser('Никита', 'admin', '123456', 'Администратор');
+$user = new SuperUser('Евгения', 'admin', '123456', 'Администратор');
 
 $user->showInfo();
