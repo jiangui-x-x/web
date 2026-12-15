@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 $now = time();
 
-$birthdayDay = 6;
+$birthdayDay = 27;
 $birthdayMonth = 1;
 
 $year = (int)date('Y', $now);
