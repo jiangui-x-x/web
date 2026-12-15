@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 if ($error !== null) {
     echo '<p>' . htmlspecialchars($error) . '</p>';
 } elseif ($result !== null) {
-    echo '<p>' . htmlspecialchars("{$num1 }{$operator }{$num2 }={ $result}") . '</p>';
+    echo '<p>' . htmlspecialchars("{$num1} {$operator} {$num2} = {$result}") . '</p>';
 }
 ?>
 
