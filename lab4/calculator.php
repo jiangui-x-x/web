@@ -5,8 +5,8 @@ $result = null;
 $error = null;
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $num1 = filter_input(INPUT_POST, 'num1', FILTER_VALIDATE_FLOAT);
-    $num2 = filter_input(INPUT_POST, 'num2', FILTER_VALIDATE_FLOAT);
+    $num1 = filter_input(INPUT_POST, 'num1', FILTER_VALIDATE_INT);
+    $num2 = filter_input(INPUT_POST, 'num2', FILTER_VALIDATE_INT);
     $operator = $_POST['operator'] ?? '';
 
     if ($num1 === false || $num1 === null || $num2 === false || $num2 === null) {
